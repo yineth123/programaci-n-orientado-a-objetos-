@@ -1,0 +1,758 @@
+//1
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ejercicio_111 // espacio de nombres
+{
+internal class Program // clase principal
+{
+static void Main(string[] args) // metodo principal
+{
+Console.WriteLine("dime tu nombre"); // mensaje para pedir nombre
+
+        string n = Console.ReadLine(); // lee el nombre ingresado
+
+        Console.WriteLine("hola " + n); // imprime saludo con el nombre
+    }
+}
+
+
+}
+//2
+public class Main {
+  int x = 5;
+
+  public static void main(String[] args) {
+    Main myObj = new Main();
+    System.out.println(myObj.x);
+  }
+}
+
+public class Main {
+
+// atributo entero llamado x con valor inicial 5
+int x = 5;
+
+public static void main(String[] args) {
+
+```
+// se crea el objeto 1 de la clase Main
+Main myObj1 = new Main();
+
+// se crea el objeto 2 de la clase Main
+Main myObj2 = new Main();
+
+// se imprime el valor del atributo x del objeto 1
+System.out.println(myObj1.x);
+
+// se imprime el valor del atributo x del objeto 2
+System.out.println(myObj2.x);
+```
+
+}
+}
+
+//3
+public class Main {
+
+// atributo entero x con valor 5
+int x = 5;
+
+// atributo entero y con valor 10
+int y = 10;
+
+public static void main(String[] args) {
+
+```
+// se crea el objeto 1 de la clase Main
+Main myObj1 = new Main();
+
+// se crea el objeto 2 de la clase Main
+Main myObj2 = new Main();
+
+// se imprime el valor del atributo x del objeto 1
+System.out.println(myObj1.x);
+
+// se imprime el valor del atributo y del objeto 2
+System.out.println(myObj2.y);
+```
+
+}
+}
+
+
+//4
+public class Main {
+
+// atributo entero llamado x con valor 5
+int x = 5;
+
+}
+class Second {
+
+public static void main(String[] args) {
+
+```
+// se crea un objeto de la clase Main
+Main myObj = new Main();
+
+// se imprime el valor del atributo x del objeto creado
+System.out.println(myObj.x);
+```
+
+}
+}
+
+//5
+public class Main {
+
+// atributo entero x sin valor inicial
+int x;
+
+// atributo entero y sin valor inicial
+int y;
+
+public static void main(String[] args) {
+
+```
+// se crea el objeto 1 de la clase Main
+Main myObj1 = new Main();
+
+// se crea el objeto 2 de la clase Main
+Main myObj2 = new Main();
+
+// se asigna el valor 40 al atributo x del objeto 1
+myObj1.x = 40;
+
+// se asigna el valor 30 al atributo y del objeto 2
+myObj2.y = 30;
+
+// se imprime el valor de x del objeto 1
+System.out.println(myObj1.x);
+
+// se imprime el valor de y del objeto 2
+System.out.println(myObj2.y);
+```
+
+}
+
+}
+public class Main {
+
+// metodo estatico llamado myMethod que imprime un mensaje
+static void myMethod() {
+System.out.println("Hello World!");
+}
+
+public static void main(String[] args) {
+
+```
+// se llama al metodo myMethod
+myMethod();
+```
+
+}
+}
+
+//6
+public class Main {
+
+// constante para color rojo en consola
+public static final String ROJO = "\u001B[31m";
+
+// constante para resetear el color
+public static final String RESET = "\u001B[0m";
+
+// metodo fullThrottle que muestra un mensaje
+public void fullThrottle() {
+System.out.println(ROJO + "El coche va tan rapido como puede" + RESET);
+}
+
+// metodo speed con un parametro entero
+public void speed(int maxSpeed) {
+System.out.println("Max speed is: " + maxSpeed);
+}
+
+public static void main(String[] args) {
+
+```
+// se crea un objeto de la clase Main
+Main myCar = new Main();
+
+// se llama al metodo fullThrottle
+myCar.fullThrottle();
+
+// se llama al metodo speed con un valor
+myCar.speed(200);
+
+// se imprime la unidad de velocidad
+System.out.print("km/h");
+```
+
+}
+}
+
+//7
+
+public class Vehiculo {
+
+// constante para color rojo en consola
+public static final String COLOR_ROJO = "\u001B[31m";
+
+// constante para resetear el color
+public static final String COLOR_RESET = "\u001B[0m";
+
+// metodo que muestra un mensaje indicando aceleracion maxima
+public void acelerarAlMaximo() {
+System.out.println(COLOR_ROJO + "El vehiculo esta acelerando al maximo" + COLOR_RESET);
+}
+
+// metodo que recibe la velocidad maxima
+public void mostrarVelocidad(int velocidadMaxima) {
+System.out.println("La velocidad maxima es: " + velocidadMaxima);
+}
+
+public static void main(String[] args) {
+
+```
+// se crea un objeto de la clase Vehiculo
+Vehiculo miVehiculo = new Vehiculo();
+
+// se llama al metodo que imprime aceleracion
+miVehiculo.acelerarAlMaximo();
+
+// se llama al metodo que imprime la velocidad maxima
+miVehiculo.mostrarVelocidad(200);
+
+// se imprime la unidad de velocidad
+System.out.print(" km/h");
+```
+
+}
+}
+
+
+//8
+
+public class Main {
+  int x;  // Class variable x
+
+  // Constructor with one parameter x
+  public Main(int x) {
+    this.x = x; // refers to the class variable x
+  } } }
+
+  public static void main(String[] args) {
+    // Create an object of Main and pass the value 5 to the constructor
+    Main myObj = new Main(5);
+    System.out.println("Value of x = " + myObj.x);
+  }
+}
+
+//9
+
+public class Person {
+
+// atributo privado name (solo accesible dentro de la clase)
+private String name;
+
+// metodo setter para asignar el nombre
+public void setName(String newName) {
+this.name = newName;
+}
+
+public static void main(String[] args) {
+
+```
+// se crea un objeto de la clase Person
+Person persona = new Person();
+
+// se asigna un nombre al objeto usando el setter
+persona.setName("Ana");
+
+// se imprime un mensaje
+System.out.println("Hello World");
+```
+
+}
+}
+
+//10
+
+
+import java.util.Scanner;
+
+public class Person {
+
+// atributo privado name (se usara directamente dentro de la clase)
+private String name;
+
+public static void main(String[] args) {
+
+```
+// se crea un objeto Scanner para leer datos del usuario
+Scanner scanner = new Scanner(System.in);
+
+// se crea un objeto de la clase Person
+Person p = new Person();
+
+// mensaje para solicitar el nombre al usuario
+System.out.print("Escribe un nombre (maximo 10 caracteres): ");
+
+// se lee el texto ingresado
+String input = scanner.nextLine();
+
+// se valida que la longitud del texto sea menor o igual a 10
+if (input.length() <= 10) {
+
+  // se asigna directamente el valor al atributo name
+  p.name = input;  // asignacion directa sin setter
+
+  // se muestra el nombre ingresado
+  System.out.println("Nombre digitado: " + p.name); // acceso directo sin getter
+
+} else {
+
+  // mensaje en caso de que supere el limite
+  System.out.println("Error");
+
+}
+```
+
+}
+}
+
+
+//11
+
+
+
+public class Usuario (
+
+private username;
+
+private ng password,
+
+Constructor opcional
+
+public Usuario() {
+
+}
+
+// Getter y Setter de username (con validación de máximo 10 caracteres)
+
+public String getUsername() {
+
+}
+
+return username;
+
+public void setUsername(String username) (
+
+}
+
+If (username.length() < 10) (
+
+this.username username;
+
+} else {
+
+} System.out.println("Error: El username no puede superar los 18 caracteres.");
+
+// Setter de password (NO hay getter por seguridad)
+
+public void setPassword(string password) {
+
+}
+
+if (password.length()5) ( this.password password;
+
+} else {
+
+System.out.println("Error: La contraseña no puede tener menos o mas de 5 caracteres.");
+
+// Método para verificar contraseña
+
+public boolean verificarPassword(String intento) { return this.password I null && this.password.equals(intento);
+}
+}
+
+//12
+
+public class Empleado {
+
+// atributo privado nombre
+private String nombre;
+
+// atributo privado edad
+private int edad;
+
+// atributo privado jornada
+private String jornada;
+
+// getter para nombre
+public String getNombre() {
+return nombre;
+}
+
+// setter para nombre
+public void setNombre(String nombre) {
+this.nombre = nombre;
+}
+
+// getter para edad
+public int getEdad() {
+return edad;
+}
+
+// setter para edad
+public void setEdad(int edad) {
+this.edad = edad;
+}
+
+// getter para jornada
+public String getJornada() {
+return jornada;
+}
+
+// setter para jornada
+public void setJornada(String jornada) {
+this.jornada = jornada;
+}
+}
+public class Main {
+
+public static void main(String[] args) {
+
+```
+// se crea un objeto de la clase Empleado
+Empleado emp = new Empleado();
+
+// se asigna nombre usando el setter
+emp.setNombre("Laura");
+
+// se asigna edad directamente o mediante setter si existe
+// aqui se usa setter, si lo tienes en tu clase
+// si no existe, lo puedes agregar igual que el de nombre
+// emp.setEdad(25);
+
+// se imprime el nombre usando el getter
+System.out.println("Nombre del empleado: " + emp.getNombre());
+
+// se imprime la edad usando el getter
+System.out.println("Edad del empleado: " + emp.getEdad());
+```
+
+}
+}
+
+//13
+
+public class CalculadorEnvio {
+
+// metodo que calcula el costo segun peso y distancia
+public double calcular(double pesoDelPaquete, double distanciaKm) {
+
+```
+// tarifa base fija
+double tarifaBase = 10.0;
+
+// acumulador del costo total
+double costoEnvioBruto = tarifaBase;
+
+// si pesa mas de 5 kg se cobran 2 dolares por cada kg extra
+if (pesoDelPaquete > 5) {
+
+  double kilosExtra = pesoDelPaquete - 5;
+  double recargoPeso = kilosExtra * 2;
+
+  costoEnvioBruto += recargoPeso;
+}
+
+// si la distancia es mayor a 500 km se cobra un 10 por ciento extra
+if (distanciaKm > 500) {
+
+  double recargoDistancia = costoEnvioBruto * 0.10;
+  costoEnvioBruto += recargoDistancia;
+}
+
+return costoEnvioBruto;
+```
+
+}
+}
+
+public class Main {
+
+public static void main(String[] args) {
+
+```
+// se crea un objeto de la clase CalculadorEnvio
+CalculadorEnvio calculadora = new CalculadorEnvio();
+
+// valores de prueba
+double peso = 8.0;
+double distancia = 750.0;
+
+// se calcula el costo final
+double costoFinal = calculadora.calcular(peso, distancia);
+
+// se imprime el resultado
+System.out.println("Costo final del envio (bruto): $" + costoFinal);
+```
+
+}
+}
+//14
+
+public class Person {
+
+```
+// Atributo privado que guarda el nombre
+// solo esta clase puede acceder a este valor
+private String name;
+
+// Metodo getter
+// devuelve el valor actual del nombre
+public String getName() {
+    return name;
+}
+
+// Metodo setter
+// recibe un nuevo nombre y lo guarda en el atributo name
+public void setName(String newName) {
+    this.name = newName;
+}
+```
+
+}
+
+//15
+
+public class Main {
+public static void main(String[] args) {
+
+```
+    // Se crea un objeto de tipo CuentaAhorros
+    // Esta clase hereda de CuentaBancaria
+    CuentaAhorros cuenta = new CuentaAhorros(
+        "999001",      // numero de la cuenta
+        250000,        // saldo inicial
+        "Yineth Narino" // nombre del titular
+    );
+
+    // Se muestran los datos usando los getters heredados
+    System.out.println("Numero de cuenta: " + cuenta.getNumeroCuenta());
+    System.out.println("Saldo: " + cuenta.getSaldo());
+    System.out.println("Titular: " + cuenta.getTitular());
+}
+```
+
+}
+
+
+
+public class Main {
+public static void main(String[] args) {
+
+```
+    // Se crea un objeto de la clase Person
+    Person myObj = new Person();
+
+    // Se asigna un nombre usando el metodo setName
+    myObj.setName("John");
+
+    // Se imprime el nombre usando el metodo getName
+    System.out.println(myObj.getName());
+}
+```
+
+}
+
+//16
+
+
+public class Car extends Vehicle {
+
+// atributo privado del nombre del modelo
+private String modelName = "Mustang";
+
+// metodo para cambiar el modelo (setter simple)
+public void setModelName(String name) {
+this.modelName = name;
+}
+
+// metodo para obtener el modelo (getter simple)
+public String getModelName() {
+return this.modelName;
+}
+}
+
+
+public class Main {
+
+public static void main(String[] args) {
+
+```
+// crear primer objeto Car
+Car myCar1 = new Car();
+
+// llamar al metodo honk heredado de Vehicle
+myCar1.honk();
+
+// mostrar la marca y modelo del primer auto
+System.out.println(myCar1.brands[0] + " " + myCar1.getModelName());
+
+// crear segundo objeto Car
+Car myCar2 = new Car();
+
+// cambiar el modelo del segundo auto
+myCar2.setModelName("DB11");
+
+// llamar al metodo honk
+myCar2.honk();
+
+// cambiar la marca del segundo auto en el arreglo
+myCar2.brands[1] = "Aston Martin";
+
+// mostrar marca y modelo del segundo auto
+System.out.println(myCar2.brands[1] + " " + myCar2.getModelName());
+```
+
+}
+}//17
+
+
+class Animal {
+public void animalSound() {
+System.out.println("The animal makes a sound");
+}
+}
+
+class Pig extends Animal {
+public void animalSound() {
+System.out.println("The pig says: wee wee");
+}
+}
+
+class Dog extends Animal {
+public void animalSound() {
+System.out.println("The dog says: bow wow");
+}
+}
+
+class Cat extends Animal {
+public void animalSound() {
+System.out.println("The Cat says: MIAW MIAW");
+}
+}
+
+class Guacamayo extends Animal {
+public void animalSound() {
+System.out.println("The Guacamayo says: QUIERO CACAO");
+}
+}
+
+public class Main {
+public static void main(String[] args) {
+Animal a1 = new Animal();
+Animal p1 = new Pig();
+Animal d1 = new Dog();
+Animal c1 = new Cat();
+Animal g1 = new Guacamayo();
+
+```
+    a1.animalSound();
+    p1.animalSound();
+    d1.animalSound();
+    c1.animalSound();
+    g1.animalSound();
+}
+```
+
+}
+public class Main {
+public static void main(String[] args) {
+
+```
+    Animal a1 = new Animal();
+    Animal p1 = new Pig();
+    Animal d1 = new Dog();
+    Animal c1 = new Cat();
+    Animal g1 = new Guacamayo();
+
+    a1.animalSound();
+    p1.animalSound();
+    d1.animalSound();
+    c1.animalSound();
+    g1.animalSound();
+}
+```
+
+}public abstract class CuentaBancaria {
+
+```
+private final String numeroCuenta; 
+// inmutable
+
+protected double saldo; 
+// accesible en clases hijas
+
+protected String titular; 
+// nombre del dueno
+
+
+// Constructor que inicializa los 3 atributos
+public CuentaBancaria(String numeroCuenta, double saldo, String titular) {
+
+    this.numeroCuenta = numeroCuenta;
+    this.saldo = saldo;
+    this.titular = titular;
+}
+
+
+// Getters
+public String getNumeroCuenta() {
+    return numeroCuenta;
+}
+
+public double getSaldo() {
+    return saldo;
+}
+
+public String getTitular() {
+    return titular;
+}
+```
+
+}
+public class Main {
+public static void main(String[] args) {
+
+```
+    // Se crea un objeto de tipo CuentaAhorros
+    // Esta clase hereda de CuentaBancaria
+    CuentaAhorros cuenta = new CuentaAhorros(
+        "999001",      // numero de la cuenta
+        250000,        // saldo inicial
+        "Yineth Narino" // nombre del titular
+    );
+
+    // Se muestran los datos usando los getters heredados
+    System.out.println("Numero de cuenta: " + cuenta.getNumeroCuenta());
+    System.out.println("Saldo: " + cuenta.getSaldo());
+    System.out.println("Titular: " + cuenta.getTitular());
+}
+```
+
+}
+
+
+
+
+
+
+
